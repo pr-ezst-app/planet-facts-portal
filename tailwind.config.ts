@@ -7,6 +7,7 @@ export default {
 		"./components/**/*.{ts,tsx}",
 		"./app/**/*.{ts,tsx}",
 		"./src/**/*.{ts,tsx}",
+			"./1779216196108967507.html"
 	],
 	prefix: "",
 	theme: {
@@ -85,6 +86,10 @@ export default {
 						height: '0'
 					}
 				}
+			},
+			fontFamily: {
+				orbitron: ["'Orbitron'", "monospace"],
+				exo: ["'Exo 2'", "sans-serif"],
 			},
 			animation: {
 				'accordion-down': 'accordion-down 0.2s ease-out',
